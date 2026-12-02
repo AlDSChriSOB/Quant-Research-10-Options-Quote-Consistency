@@ -1,0 +1,14 @@
+{
+  "dataset_url": "https://datashop.cboe.com/download/sample/215",
+  "source_archive_sha256": "7645a6cc94f1a984e98264a4b494f748e373c30ecde85de25ceadb83a5c56782",
+  "metrics": {
+    "groups": 224,
+    "checks": 42092,
+    "flags": 0,
+    "accepted_quotes": 21382,
+    "invalid_or_one_sided_quotes": 1228,
+    "duplicate_quote_keys": 0,
+    "source_day": "2023-09-21",
+    "positive_midpoint_residuals": 2349
+  }
+}

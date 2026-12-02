@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Options quote-slice consistency</title><style>body{font:1rem system-ui;margin:auto;padding:1rem;max-width:55rem;background:#ebf1f6;color:#173042}main{background:white;border-radius:12px;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><main><h1>Options quote-slice consistency</h1><p>This uses the Cboe public market-data sample. Groups are same root, underlying, quote timestamp, expiry, and option type; adjacent-strike monotonicity and convexity are screened with spreads. Quotes with no two-sided positive size, invalid prices or duplicate strikes are excluded. Flags do not establish executable arbitrage: size, fees, timing, fills and exercise constraints matter. No calendar or IV calibration claims.</p><p><a href="https://datashop.cboe.com/option-quote-intervals">Source methodology</a> | <a href="results.json" download>Download results JSON</a></p><h2>Observed results and provenance</h2><pre>{
+  &quot;dataset_url&quot;: &quot;https://datashop.cboe.com/download/sample/215&quot;,
+  &quot;source_archive_sha256&quot;: &quot;7645a6cc94f1a984e98264a4b494f748e373c30ecde85de25ceadb83a5c56782&quot;,
+  &quot;metrics&quot;: {
+    &quot;groups&quot;: 224,
+    &quot;checks&quot;: 42092,
+    &quot;flags&quot;: 0,
+    &quot;accepted_quotes&quot;: 21382,
+    &quot;invalid_or_one_sided_quotes&quot;: 1228,
+    &quot;duplicate_quote_keys&quot;: 0,
+    &quot;source_day&quot;: &quot;2023-09-21&quot;,
+    &quot;positive_midpoint_residuals&quot;: 2349
+  }
+}</pre></main></html>
